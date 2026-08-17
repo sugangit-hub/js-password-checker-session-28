@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Session 28</title>
+  <link rel="stylesheet" href="mystyle.css">
+  <script src="myscript.js" defer></script>
+</head>
+<body>
+      <!-- Password Checker string search method match()  real life project-->
+
+      <div class="container">
+        <h1>🔐 Password Checker</h1>
+        <div class="input-box">
+          <input type="password" maxlength="20" id="pass" placeholder="Enter Password" 
+          oninput="checkpassword()">
+          <span class="eye" id="eye" onclick="togglepassword()"></span>
+        </div>
+        <div class="bar" id="bar"></div>
+        <div class="text" id="text">Strength</div>
+        <ul>
+          <li id="len" class="invalid"> At least 8 to 20 character</li>
+          <li id="upper" class="invalid">Uppercase letter</li>
+          <li id="lower" class="invalid">Lowercase letter</li>
+          <li id="num" class="invalid">Number</li>
+          <li id="sym" class="invalid">Special Character</li>
+        </ul>
+        <button id="btn" disabled>Submit</button>
+      </div>
+    
+</body>
+</html>
